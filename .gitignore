@@ -12,3 +12,11 @@ __pycache__/
 desktop.ini
 Thumbs.db
 __MACOSX/
+
+# Python version
+.venv/
+python/resultats/
+
+# Outputs of run_all.m
+results/
+results.zip
